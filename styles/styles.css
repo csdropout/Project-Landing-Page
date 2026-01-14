@@ -22,8 +22,11 @@
 .hero,
 .footer {
     background-color: #1f2937;
-    padding: 0 100px 100px;
     color: #f9faf8;
+}
+
+.hero {
+    padding: 0 100px 100px;
 }
 
 .navbar {
@@ -141,4 +144,16 @@ ul.header-link-text li{
     flex: 1;
     text-align: center;
     align-content: center;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+
+.footer div {
+    flex: 1;
+    text-align: center;
 }
