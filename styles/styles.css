@@ -64,3 +64,33 @@ ul.header-link-text li{
     width: 300px;
     height: auto;
 }
+
+.information-header-text {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1f2937;
+    text-align: center;
+}
+
+.information-content {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.info-sub-content {
+    text-align: center;
+}
+
+.info-sub-content img {
+    height: 250px;
+    max-width: 250px;
+    flex: 1 1 auto;
+    border: 3px lightblue solid;
+    border-radius: 10px;
+}
+
+.information-section {
+    padding: 20px 0 40px
+}
