@@ -84,9 +84,8 @@ ul.header-link-text li{
 }
 
 .info-sub-content img {
-    height: 250px;
+    max-height: 250px;
     max-width: 250px;
-    flex: 1 1 auto;
     border: 3px lightblue solid;
     border-radius: 10px;
 }
