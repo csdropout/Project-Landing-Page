@@ -6,7 +6,6 @@
 .hero-main-text {
     font-size: 48px;
     font-weight: 900;
-    color: #f9faf8;
 }
 
 .hero-subtext,
@@ -17,7 +16,6 @@
 
 .hero-logo-text {
     font-size: 24px;
-    color: #f9faf8;
     flex: 1;
 }
 
@@ -25,6 +23,7 @@
 .footer {
     background-color: #1f2937;
     padding: 0 100px 100px;
+    color: #f9faf8;
 }
 
 .navbar {
@@ -49,10 +48,11 @@ ul.header-link-text li{
     margin-top: 20px;
 }
 
-.hero-button {
-    background-color: #3882f6;
+.sign-up-button {
     border-radius: 5px;
     width: 80px;
+    padding: 5px;
+    border-color: white;
 }
 
 .hero-img,
@@ -114,4 +114,31 @@ ul.header-link-text li{
 .quote-text,
 .quote-author {
     margin: 50px 150px 0;
+}
+
+.call-to-action-main,
+.sign-up-button {
+    background-color: #3882f6;
+    color: #e5e7eb;
+}
+
+.call-to-action-main {
+    margin: 100px 150px;
+    padding: 50px 100px;
+    display: flex;
+    border-radius: 5px;
+}
+
+.call-to-action-text {
+    flex: 3;
+}
+
+.call-to-action-text p {
+    margin: 0px 0;
+}
+
+.call-to-action-button {
+    flex: 1;
+    text-align: center;
+    align-content: center;
 }
